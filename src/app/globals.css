@@ -1,0 +1,35 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light dark;
+}
+
+html, body {
+  height: 100%;
+}
+
+body {
+  @apply bg-ink-50 text-ink-900 antialiased;
+}
+
+@media (prefers-color-scheme: dark) {
+  body {
+    @apply bg-ink-950 text-ink-100;
+  }
+}
+
+/* Prose tweaks for AI-generated articles */
+.prose-app h1 { @apply text-3xl font-semibold mb-4; }
+.prose-app h2 { @apply text-xl font-semibold mt-6 mb-2; }
+.prose-app p { @apply leading-relaxed mb-3; }
+.prose-app ul { @apply list-disc pl-6 mb-3; }
+.prose-app ol { @apply list-decimal pl-6 mb-3; }
+
+/* Shimmer skeleton */
+.shimmer {
+  background: linear-gradient(90deg, rgba(0,0,0,0.04) 0%, rgba(0,0,0,0.10) 50%, rgba(0,0,0,0.04) 100%);
+  background-size: 200% 100%;
+  @apply animate-shimmer;
+}
